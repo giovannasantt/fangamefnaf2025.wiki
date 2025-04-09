@@ -7,7 +7,6 @@
   <img src="https://img.shields.io/badge/Status-Em%20Desenvolvimento-orange?style=for-the-badge" alt="Status">
   <img src="https://img.shields.io/badge/Versão-0.2.9-blue?style=for-the-badge" alt="Versão">
     <img src="https://img.shields.io/badge/Markdown-%23%23302c9b.svg?style=for-the-badge&logo=markdown&logoColor=white" alt="Markdown">
-
 </p>
 
 # GDD Template
@@ -41,7 +40,7 @@ O template é dividido nas seguintes seções principais:
 
 ## Como Utilizar
 
-1. **Clone o Repositório:** `git clone https://github.com/allefrodrigo/gdd-template.git`
+1. **Clone o Repositório:** `git clone https://github.com/giovannasantt/gdd-template.git`
 2. **Edite o Template:** Abra o arquivo Markdown e preencha cada seção com as informações do seu jogo.
 3. **Personalize:** Adapte e adicione seções conforme necessário para atender às necessidades específicas do seu projeto.
 
