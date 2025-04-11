@@ -1,10 +1,3 @@
--   [Home](https://github.com/giovannasantt/fangamefnaf2025/wiki)
-    -   [GDD Template](https://github.com/giovannasantt/fangamefnaf2025/wiki#gdd-template) </br>
-    -   [Objetivo](https://github.com/giovannasantt/fangamefnaf2025/wiki#objetivo)
-    -   [Para quem é destinado](https://github.com/giovannasantt/fangamefnaf2025/wiki#para-quem-%C3%A9-destinado)
-    -   [Estrutura do Documento](https://github.com/giovannasantt/fangamefnaf2025/wiki#estrutura-do-documento)
-    -   [Como Utilizar](https://github.com/giovannasantt/fangamefnaf2025/wiki#como-utilizar)
-    -   [Sumário](https://github.com/giovannasantt/fangamefnaf2025/wiki#sum%C3%A1rio)
 -   [1. Informações Gerais](https://github.com/giovannasantt/fangamefnaf2025/wiki/1.-Informa%C3%A7%C3%B5es-Gerais)</br>
     -   [1. Informações Gerais](https://github.com/giovannasantt/fangamefnaf2025/wiki/1.-Informa%C3%A7%C3%B5es-Gerais#1-informa%C3%A7%C3%B5es-gerais)
     -   [1.1. Título do Jogo](https://github.com/giovannasantt/fangamefnaf2025/wiki/1.-Informa%C3%A7%C3%B5es-Gerais#11-t%C3%ADtulo-do-jogo)
@@ -31,4 +24,4 @@
     -   [5.4. Interface do Usuário (UI)](https://github.com/giovannasantt/fangamefnaf2025/wiki/5.-Arte-e-Estilo-Visual#54-interface-do-usu%C3%A1rio-ui)
     -   [5.5. Paleta de Cores](https://github.com/giovannasantt/fangamefnaf2025/wiki/5.-Arte-e-Estilo-Visual#55-paleta-de-cores)
 -   [6. Áudio](https://github.com/giovannasantt/fangamefnaf2025/wiki/6.-%C3%81udio)</br>
-    -   [6.1. Efeitos Sonoros](https://github.com/giovannasantt/fangamefnaf2025/wiki/6.-%C3%81udio#62-efeitos-sonoros))
+    -   [6.1. Efeitos Sonoros](https://github.com/giovannasantt/fangamefnaf2025/wiki/6.-%C3%81udio#62-efeitos-sonoros)
